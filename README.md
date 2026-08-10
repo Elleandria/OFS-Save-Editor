@@ -7,7 +7,7 @@
 
 • Stamina - Set your current stamina value.
 
-• Upgrades - All 13 upgrades organized by Factory, Licenses, and Equipment tabs matching the in-game layout. Max caps enforced per upgrade so you can't accidentally corrupt your save. One-click "Max Everything" or max by category.
+• Upgrades - All 15 upgrades organized by Factory, Licenses, and Equipment tabs matching the in-game layout. Max caps enforced per upgrade so you can't accidentally corrupt your save. One-click "Max Everything" or max by category.
 
 • Player Bag - Add, remove, or change item quantities. Weight limit enforced based on your current Backpack upgrade level (Lv0: 50 lbs → Lv4: 100 lbs). Visual weight bar shows how full your bag is.
 
